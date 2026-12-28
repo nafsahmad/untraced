@@ -4,6 +4,11 @@ Shows how much of a HubSpot pipeline can't be traced back to a campaign, in doll
 
 On the sample data: **$139,500 of $293,500 (47.5%) can't be traced.** All sample contacts, companies and amounts are made up.
 
+
+![Untraced report showing $139,500 of a $293,500 pipeline can't be traced to a campaign, with the deals to fix first](images/report.png)
+
+*Sample data in a test HubSpot account. All contacts, companies and amounts are made up.*
+
 ## Try it without a HubSpot account
 
     python -m venv .venv
