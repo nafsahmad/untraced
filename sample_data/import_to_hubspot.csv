@@ -1,0 +1,32 @@
+First Name,Last Name,Email,utm_source,utm_medium,utm_campaign,Deal Name,Amount,Pipeline,Deal Stage
+Ada,Reed,ada.reed@example.com,google,cpc,spring_demo,Northwind - Growth plan,12000,Sales Pipeline,Appointment Scheduled
+Ben,Cole,ben.cole@example.com,linkedin,paid_social,ops_leaders,Brightpath - Growth plan,8000,Sales Pipeline,Qualified To Buy
+Chloe,Hart,chloe.hart@example.com,google,cpc,spring_demo,Cedarworks - Growth plan,15000,Sales Pipeline,Presentation Scheduled
+Dan,Voss,dan.voss@example.com,newsletter,email,march_digest,Dovetail - Growth plan,6000,Sales Pipeline,Contract Sent
+Ella,Lane,ella.lane@example.com,linkedin,paid_social,ops_leaders,Eastgate - Growth plan,9500,Sales Pipeline,Closed Won
+Femi,Ade,femi.ade@example.com,google,cpc,spring_demo,Fernhill - Growth plan,22000,Sales Pipeline,Appointment Scheduled
+Grace,Moss,grace.moss@example.com,newsletter,email,march_digest,Glasswing - Growth plan,4000,Sales Pipeline,Qualified To Buy
+Hugo,Kerr,hugo.kerr@example.com,google,cpc,spring_demo,Harborline - Growth plan,11000,Sales Pipeline,Presentation Scheduled
+Ines,Vega,ines.vega@example.com,linkedin,paid_social,ops_leaders,Ironleaf - Growth plan,7500,Sales Pipeline,Contract Sent
+Jack,Shaw,jack.shaw@example.com,linkedin,paid_social,ops_leaders,Juniper - Growth plan,18000,Sales Pipeline,Closed Won
+Kemi,Obi,kemi.obi@example.com,newsletter,email,march_digest,Kiteworks - Growth plan,5000,Sales Pipeline,Appointment Scheduled
+Liam,Ford,liam.ford@example.com,google,cpc,spring_demo,Lumenly - Growth plan,13000,Sales Pipeline,Qualified To Buy
+Maya,Rao,maya.rao@example.com,Google,cpc,spring_demo,Maplecrest - Growth plan,9000,Sales Pipeline,Presentation Scheduled
+Noah,West,noah.west@example.com,LinkedIn,Paid Social,ops_leaders,Nimbus - Growth plan,6500,Sales Pipeline,Contract Sent
+Olu,Bello,olu.bello@example.com,newsletter,email,March Digest,Oakridge - Growth plan,4500,Sales Pipeline,Closed Won
+Priya,Nair,priya.nair@example.com,,,,Pinepoint - Growth plan,24000,Sales Pipeline,Appointment Scheduled
+Quinn,Hale,quinn.hale@example.com,,,,Quarry - Growth plan,10000,Sales Pipeline,Qualified To Buy
+Rosa,Cruz,rosa.cruz@example.com,,,,Riverbend - Growth plan,7000,Sales Pipeline,Presentation Scheduled
+Sam,Boyd,sam.boyd@example.com,,,,Stonebridge - Growth plan,3500,Sales Pipeline,Contract Sent
+Tara,Finn,tara.finn@example.com,,,,Tidewell - Growth plan,16000,Sales Pipeline,Closed Won
+Uma,Das,uma.das@example.com,google,cpc,,Umber - Growth plan,14000,Sales Pipeline,Appointment Scheduled
+Victor,Hahn,victor.hahn@example.com,linkedin,paid_social,,Vantage - Growth plan,8500,Sales Pipeline,Qualified To Buy
+Wale,Ojo,wale.ojo@example.com,newsletter,,,Willowbank - Growth plan,5500,Sales Pipeline,Presentation Scheduled
+Xena,Park,xena.park@example.com,google,cpc,,Xylo - Growth plan,,Sales Pipeline,Contract Sent
+Yusuf,Musa,yusuf.musa@example.com,facebook,paid_social,{{campaign.name}},Yarrow - Growth plan,19000,Sales Pipeline,Closed Won
+Zoe,Lind,zoe.lind@example.com,facebook,paid_social,{{campaign.name}},Zephyr - Growth plan,9000,Sales Pipeline,Appointment Scheduled
+Amir,Khan,amir.khan@example.com,google,cpc,undefined,Alder - Growth plan,6000,Sales Pipeline,Qualified To Buy
+Bola,Ige,bola.ige@example.com,https://example.com/?utm_source=google,cpc,spring_demo,Birch - Growth plan,4000,Sales Pipeline,Presentation Scheduled
+Carl,Holt,carl.holt@example.com,google,cpc,spring_demo,Copperfield - Growth plan,20000,Sales Pipeline,Closed Lost
+Dina,Sato,dina.sato@example.com,,,,Driftwood - Growth plan,12500,Sales Pipeline,Closed Lost
+Ada,Reed,ada.reed@example.com,google,cpc,spring_demo,Northwind - Add-on seats,3000,Sales Pipeline,Contract Sent
